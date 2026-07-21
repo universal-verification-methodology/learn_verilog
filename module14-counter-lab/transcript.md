@@ -1,7 +1,7 @@
 ﻿# Module 14 — Counter patterns
 
-**Module id:** module14-counter-lab  
-**Lab:** counter-lab  
+**Module id:** module14-counter-lab
+**Lab:** counter-lab
 **Tracks:** A · B
 
 ## Slide 1 — Counter patterns
@@ -27,27 +27,27 @@ In the real Verilog track, open this module's examples folder. One sketch is a f
 ```verilog
 // counter_demo.v - up and modulo counters
 module up_counter4(
-  input        clk,
-  input        rst,
-  input        ce,
-  output reg [3:0] q
+ input clk,
+ input rst,
+ input ce,
+ output reg [3:0] q
 );
-  always @(posedge clk) begin
-    if (rst) q <= 4'd0;
-    else if (ce) q <= q + 4'd1;
-  end
+ always @(posedge clk) begin
+ if (rst) q <= 4'd0;
+ else if (ce) q <= q + 4'd1;
+ end
 endmodule
 
 module mod10_counter(
-  input        clk,
-  input        rst,
-  output reg [3:0] q
+ input clk,
+ input rst,
+ output reg [3:0] q
 );
-  always @(posedge clk) begin
-    if (rst) q <= 4'd0;
-    else if (q == 4'd9) q <= 4'd0;
-    else q <= q + 4'd1;
-  end
+ always @(posedge clk) begin
+ if (rst) q <= 4'd0;
+ else if (q == 4'd9) q <= 4'd0;
+ else q <= q + 4'd1;
+ end
 endmodule
 
 // iverilog -t null counter_demo.v - syntax check only

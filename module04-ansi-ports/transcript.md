@@ -1,7 +1,7 @@
 # Module 04 — ANSI vs non-ANSI ports
 
-**Module id:** module04-ansi-ports  
-**Lab:** ansi-ports  
+**Module id:** module04-ansi-ports
+**Lab:** ansi-ports
 **Tracks:** A · B
 
 ## Slide 1 — ANSI vs non-ANSI ports
@@ -27,17 +27,17 @@ In the real Verilog track, open this module’s examples folder and read the pai
 ```verilog
 // and2_styles.v — same AND, two port-list conventions
 module and2_nonansi(a, b, y);
-  input  a, b;
-  output y;
-  assign y = a & b;
+ input a, b;
+ output y;
+ assign y = a & b;
 endmodule
 
 module and2_ansi(
-  input  wire a,
-  input  wire b,
-  output wire y
+ input wire a,
+ input wire b,
+ output wire y
 );
-  assign y = a & b;
+ assign y = a & b;
 endmodule
 
 // iverilog -t null and2_styles.v — syntax check only

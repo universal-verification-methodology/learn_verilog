@@ -14,10 +14,10 @@ cat "$EX"
 echo
 
 if command -v iverilog >/dev/null 2>&1; then
-  printf '%s\n' '$ iverilog -t null examples/and2/and2.v'
-  iverilog -t null "$EX"
-  echo '(syntax check passed)'
+ printf '%s\n' '$ iverilog -t null examples/and2/and2.v'
+ iverilog -t null "$EX"
+ echo '(syntax check passed)'
 else
-  echo '# iverilog not on PATH — editor-only sketch is still valid Track A practice'
+ echo '# iverilog not on PATH — editor-only sketch is still valid Track A practice'
 fi
 echo

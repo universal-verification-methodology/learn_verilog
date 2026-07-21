@@ -1,7 +1,7 @@
 # Module 00 — Welcome to Verilog RTL
 
-**Module id:** module00-intro  
-**Lab:** none (intro)  
+**Module id:** module00-intro
+**Lab:** none (intro)
 **Tracks:** A · B (course setup)
 
 ## Slide 1 — Welcome to Verilog RTL

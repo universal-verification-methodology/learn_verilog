@@ -1,7 +1,7 @@
 # Module 03 — wire vs reg
 
-**Module id:** module03-wire-vs-reg  
-**Lab:** wire-vs-reg  
+**Module id:** module03-wire-vs-reg
+**Lab:** wire-vs-reg
 **Tracks:** A · B
 
 ## Slide 1 — wire vs reg
@@ -27,13 +27,13 @@ In the real Verilog track, open this module’s examples folder and read the wir
 ```verilog
 // wire_vs_reg.v — same AND, two legal driving styles
 module wire_reg_demo(
-  input  a,
-  input  b,
-  output y_net,
-  output reg y_var
+ input a,
+ input b,
+ output y_net,
+ output reg y_var
 );
-  assign y_net = a & b;      // continuous assign → net
-  always @(*) y_var = a & b; // procedural assign → variable
+ assign y_net = a & b; // continuous assign → net
+ always @(*) y_var = a & b; // procedural assign → variable
 endmodule
 
 // iverilog -t null wire_vs_reg.v — syntax check only

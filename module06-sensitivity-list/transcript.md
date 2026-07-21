@@ -1,7 +1,7 @@
 # Module 06 — Sensitivity lists
 
-**Module id:** module06-sensitivity-list  
-**Lab:** sensitivity-list  
+**Module id:** module06-sensitivity-list
+**Lab:** sensitivity-list
 **Tracks:** A · B
 
 ## Slide 1 — Sensitivity lists
@@ -27,18 +27,18 @@ In the real Verilog track, open this module’s examples folder and read the sen
 ```verilog
 // sensitivity.v — combo list vs clock edge
 module sens_demo(
-  input      A,
-  input      B,
-  input      clk,
-  input      D,
-  output reg Y,
-  output reg Q
+ input A,
+ input B,
+ input clk,
+ input D,
+ output reg Y,
+ output reg Q
 );
-  always @(A or B)      // combo: wake on A or B change
-    Y = A & B;
+ always @(A or B) // combo: wake on A or B change
+ Y = A & B;
 
-  always @(posedge clk) // seq: sample D on rising clk
-    Q <= D;
+ always @(posedge clk) // seq: sample D on rising clk
+ Q <= D;
 endmodule
 
 // iverilog -t null sensitivity.v — syntax check only

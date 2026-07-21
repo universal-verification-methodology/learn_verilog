@@ -10,4 +10,4 @@ Track A (real Verilog). Keep sketches tiny and synthesizable-minded.
 
 ## Stretch (optional)
 
-Peek at [`../learn_digital_verilog/`](../learn_digital_verilog/) or [`../learn_verilog_systemverilog/`](../learn_verilog_systemverilog/) for fuller examples — not required to finish the checklist.
+Keep sketches in this module’s `examples/` (or paper) — fuller RTL lives in later courses; not required for the checklist.

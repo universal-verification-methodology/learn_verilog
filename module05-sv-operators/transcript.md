@@ -1,7 +1,7 @@
 # Module 05 — Operators
 
-**Module id:** module05-sv-operators  
-**Lab:** sv-operators  
+**Module id:** module05-sv-operators
+**Lab:** sv-operators
 **Tracks:** A · B
 
 ## Slide 1 — Operators
@@ -27,17 +27,17 @@ In the real Verilog track, open this module’s examples folder and read the ope
 ```verilog
 // operators.v — bitwise vs logical, concat, reduction
 module operator_demo(
-  input  wire [3:0] a,
-  input  wire [3:0] b,
-  output wire [3:0] bw_and,
-  output wire       log_and,
-  output wire [7:0] cat_ab,
-  output wire       all_ones
+ input wire [3:0] a,
+ input wire [3:0] b,
+ output wire [3:0] bw_and,
+ output wire log_and,
+ output wire [7:0] cat_ab,
+ output wire all_ones
 );
-  assign bw_and   = a & b;   // per-bit AND
-  assign log_and  = a && b;  // logical AND → 1 bit
-  assign cat_ab   = {a, b};  // concat left then right
-  assign all_ones = &a;      // reduction AND
+ assign bw_and = a & b; // per-bit AND
+ assign log_and = a && b; // logical AND → 1 bit
+ assign cat_ab = {a, b}; // concat left then right
+ assign all_ones = &a; // reduction AND
 endmodule
 
 // iverilog -t null operators.v — syntax check only

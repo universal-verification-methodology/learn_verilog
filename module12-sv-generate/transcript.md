@@ -1,7 +1,7 @@
 # Module 12 — Generate and replication
 
-**Module id:** module12-sv-generate  
-**Lab:** sv-generate  
+**Module id:** module12-sv-generate
+**Lab:** sv-generate
 **Tracks:** A · B
 
 ## Slide 1 — Generate and replication
@@ -27,27 +27,27 @@ In the real Verilog track, open this module’s examples folder. The sketch assi
 ```verilog
 // generate_demo.v - replication + generate for
 module leaf_cell(
-  input  d,
-  output q
+ input d,
+ output q
 );
-  assign q = d;
+ assign q = d;
 endmodule
 
 module generate_demo #(
-  parameter N = 4
+ parameter N = 4
 )(
-  input  [N-1:0] d,
-  output [N-1:0] q
+ input [N-1:0] d,
+ output [N-1:0] q
 );
-  wire [N-1:0] ones;
-  assign ones = {N{1'b1}};
+ wire [N-1:0] ones;
+ assign ones = {N{1'b1}};
 
-  genvar i;
-  generate
-    for (i = 0; i < N; i = i + 1) begin : bit_cell
-      leaf_cell u (.d(d[i]), .q(q[i]));
-    end
-  endgenerate
+ genvar i;
+ generate
+ for (i = 0; i < N; i = i + 1) begin : bit_cell
+ leaf_cell u (.d(d[i]), .q(q[i]));
+ end
+ endgenerate
 endmodule
 
 // iverilog -t null generate_demo.v - syntax check only

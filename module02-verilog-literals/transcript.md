@@ -1,7 +1,7 @@
 # Module 02 — Verilog literals
 
-**Module id:** module02-verilog-literals  
-**Lab:** verilog-literals  
+**Module id:** module02-verilog-literals
+**Lab:** verilog-literals
 **Tracks:** A · B
 
 ## Slide 1 — Verilog literals
@@ -27,10 +27,10 @@ In the real Verilog track, open this module’s examples folder and read the lit
 ```verilog
 // literals.v — sized bases you will see in every RTL file
 module literal_demo;
-  localparam [7:0]  MASK_FF = 8'hFF;   // 8-bit hex — all ones
-  localparam [3:0]  PATTERN = 4'b1010; // 4-bit binary
-  localparam [15:0] COUNT   = 16'd42;  // 16-bit decimal
-  localparam [7:0]  NEG1    = 8'shFF;  // signed −1 when read as 8-bit signed
+ localparam [7:0] MASK_FF = 8'hFF; // 8-bit hex — all ones
+ localparam [3:0] PATTERN = 4'b1010; // 4-bit binary
+ localparam [15:0] COUNT = 16'd42; // 16-bit decimal
+ localparam [7:0] NEG1 = 8'shFF; // signed −1 when read as 8-bit signed
 endmodule
 
 // iverilog -t null literals.v — syntax check only

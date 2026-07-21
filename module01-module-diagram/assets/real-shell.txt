@@ -2,11 +2,11 @@
 
 $ cat examples/and2/and2.v
 module and2(
-  input  a,
-  input  b,
-  output y
+ input a,
+ input b,
+ output y
 );
-  assign y = a & b;
+ assign y = a & b;
 endmodule
 
 $ iverilog -t null examples/and2/and2.v

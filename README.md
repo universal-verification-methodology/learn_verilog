@@ -30,15 +30,15 @@ learn_verilog/
 ├── README.md
 ├── LICENSE
 ├── docs/
-│   ├── MODULES.md       # full module index (00–19)
-│   └── TWO_TRACKS.md
+│ ├── MODULES.md # full module index (00–19)
+│ └── TWO_TRACKS.md
 ├── scripts/
-│   └── module.sh
+│ └── module.sh
 ├── module00-intro/
 ├── module01-module-diagram/
-│   ├── README.md · CHECKLIST.md · EXAMPLES.md
-│   ├── outline.yaml · transcript.md
-│   └── (optional) slides / video / assets/
+│ ├── README.md · CHECKLIST.md · EXAMPLES.md
+│ ├── outline.yaml · transcript.md
+│ └── (optional) slides / video / assets/
 ├── …
 └── module19-wrap/
 ```
@@ -64,7 +64,7 @@ Then open [module00-intro/README.md](module00-intro/README.md).
 
 ```bash
 git clone --recurse-submodules \
-  git@github.com:universal-verification-methodology/learning.git
+ git@github.com:universal-verification-methodology/learning.git
 ls courses/learn_verilog
 ```
 
@@ -75,9 +75,9 @@ cd courses/learn_verilog
 # … edit module README / CHECKLIST / EXAMPLES / transcript …
 cd ../..
 python .cursor/skills/module-slides/scripts/transcript_to_outline.py \
-  courses/learn_verilog/moduleNN-slug
+ courses/learn_verilog/moduleNN-slug
 bash .cursor/skills/module-slides/scripts/narrate_clips.sh \
-  courses/learn_verilog/moduleNN-slug
+ courses/learn_verilog/moduleNN-slug
 ```
 
 ## Two learning tracks
@@ -126,4 +126,4 @@ All primary labs for this course are **shipped**: [module-diagram](https://unive
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see [`LICENSE`](LICENSE).
 
-Path split from [`learn_digital_verilog`](https://github.com/universal-verification-methodology/learn_digital_verilog) and [`learn_verilog_systemverilog`](https://github.com/universal-verification-methodology/learn_verilog_systemverilog). Platform tools and the parent monorepo may carry additional notices.
+Path split from [`learn_digital (legacy archive ignored)`](https://github.com/universal-verification-methodology/learn_digital) and [`learn_verilog / learn_systemverilog (legacy archive ignored)`](https://github.com/universal-verification-methodology/learn_verilog). Platform tools and the parent monorepo may carry additional notices.

@@ -1,7 +1,7 @@
 # Module 01 — Module / port diagram
 
-**Module id:** module01-module-diagram  
-**Lab:** module-diagram  
+**Module id:** module01-module-diagram
+**Lab:** module-diagram
 **Tracks:** A · B
 
 ## Slide 1 — Module / port diagram
@@ -27,11 +27,11 @@ In the real Verilog track, open this module’s examples folder and look at the 
 ```verilog
 // and2.v — minimal module: ports on the boundary, logic inside
 module and2(
-  input  a,
-  input  b,
-  output y
+ input a,
+ input b,
+ output y
 );
-  assign y = a & b;
+ assign y = a & b;
 endmodule
 
 // iverilog -t null and2.v — syntax check only (no simulation run)

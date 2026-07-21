@@ -1,7 +1,7 @@
 # Module 11 — localparam
 
-**Module id:** module11-localparam-lab  
-**Lab:** localparam-lab  
+**Module id:** module11-localparam-lab
+**Lab:** localparam-lab
 **Tracks:** A · B
 
 ## Slide 1 — localparam
@@ -27,18 +27,18 @@ In the real Verilog track, open this module’s examples folder. The fifo sketch
 ```verilog
 // localparam_demo.v — parameter vs localparam
 module fifo #(
-  parameter WIDTH = 8
+ parameter WIDTH = 8
 )(
-  input  [WIDTH-1:0] d,
-  output [WIDTH-1:0] q
+ input [WIDTH-1:0] d,
+ output [WIDTH-1:0] q
 );
-  localparam DEPTH = WIDTH * 2;  // derived — not overridable
-  assign q = d;
+ localparam DEPTH = WIDTH * 2; // derived — not overridable
+ assign q = d;
 endmodule
 
 module top;
-  wire [3:0] din, dout;
-  fifo #(.WIDTH(4)) u (.d(din), .q(dout));
+ wire [3:0] din, dout;
+ fifo #(.WIDTH(4)) u (.d(din), .q(dout));
 endmodule
 
 // iverilog -t null localparam_demo.v — syntax check only

@@ -13,12 +13,12 @@
 
 ## Dual-track recap
 
-If you mainly used **browser labs**, write one small `.v` for modules 01, 07–08, and 14–17.  
+If you mainly used **browser labs**, write one small `.v` for modules 01, 07–08, and 14–17.
 If you mainly used **real Verilog**, skim any skipped browser labs for interactive challenges.
 
 ## Next courses
 
-→ **learn_systemverilog** (design constructs) · **learn_iverilog** / **learn_verilator** / **learn_hdl_simulator**  
+→ **learn_systemverilog** (design constructs) · **learn_iverilog** / **learn_verilator** / **learn_hdl_simulator**
 Syllabus ladder: [../../syllabus.md](../../syllabus.md#suggested-learning-ladder)
 
 ## Media

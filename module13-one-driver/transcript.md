@@ -1,7 +1,7 @@
 # Module 13 — One-driver nets
 
-**Module id:** module13-one-driver  
-**Lab:** one-driver  
+**Module id:** module13-one-driver
+**Lab:** one-driver
 **Tracks:** A · B
 
 ## Slide 1 — One-driver nets
@@ -27,18 +27,18 @@ In the real Verilog track, open this module's examples folder. One sketch shows 
 ```verilog
 // one_driver.v - one structural driver
 module mux_one_driver(
-  input  sel,
-  input  a,
-  input  b,
-  output y
+ input sel,
+ input a,
+ input b,
+ output y
 );
-  assign y = sel ? b : a;
+ assign y = sel ? b : a;
 endmodule
 
 // fight_bad - two assigns (commented; sim -> X)
 // module fight_bad(output wire net);
-//   assign net = 1'b1;
-//   assign net = 1'b0;
+// assign net = 1'b1;
+// assign net = 1'b0;
 // endmodule
 
 // iverilog -t null one_driver.v - syntax check only

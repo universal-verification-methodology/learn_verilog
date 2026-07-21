@@ -1,7 +1,7 @@
 # Module 07 — Latch risk
 
-**Module id:** module07-latch-risk  
-**Lab:** latch-risk  
+**Module id:** module07-latch-risk
+**Lab:** latch-risk
 **Tracks:** A · B
 
 ## Slide 1 — Latch risk
@@ -27,20 +27,20 @@ In the real Verilog track, open this module’s examples folder and compare two 
 ```verilog
 // mux_styles.v — complete assign vs incomplete always
 module mux_good(
-  input  S, D0, D1,
-  output Y
+ input S, D0, D1,
+ output Y
 );
-  assign Y = S ? D1 : D0;
+ assign Y = S ? D1 : D0;
 endmodule
 
 module mux_latch_risk(
-  input  S, D0, D1,
-  output reg Y
+ input S, D0, D1,
+ output reg Y
 );
-  always @(*) begin
-    if (S) Y = D1;
-    // no else — Y not assigned when S=0 → latch risk
-  end
+ always @(*) begin
+ if (S) Y = D1;
+ // no else — Y not assigned when S=0 → latch risk
+ end
 endmodule
 
 // iverilog -t null mux_styles.v — syntax check only

@@ -1,7 +1,7 @@
 # Module 10 — Named vs positional
 
-**Module id:** module10-named-vs-positional  
-**Lab:** named-vs-positional  
+**Module id:** module10-named-vs-positional
+**Lab:** named-vs-positional
 **Tracks:** A · B
 
 ## Slide 1 — Named vs positional
@@ -27,25 +27,25 @@ In the real Verilog track, open this module’s examples folder. You will see a 
 ```verilog
 // instance_conn.v — prefer named port connections
 module dff(
-  input      clk,
-  input      d,
-  output reg q
+ input clk,
+ input d,
+ output reg q
 );
-  always @(posedge clk)
-    q <= d;
+ always @(posedge clk)
+ q <= d;
 endmodule
 
 module top(
-  input  clk,
-  input  din,
-  output qout
+ input clk,
+ input din,
+ output qout
 );
-  dff u_good (
-    .clk(clk),
-    .d  (din),
-    .q  (qout)
-  );
-  // dff u_bad(clk, qout, din);  // positional swap — compiles, miswired
+ dff u_good (
+ .clk(clk),
+ .d (din),
+ .q (qout)
+ );
+ // dff u_bad(clk, qout, din); // positional swap — compiles, miswired
 endmodule
 
 // iverilog -t null instance_conn.v — syntax check only
