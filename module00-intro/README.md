@@ -15,7 +15,7 @@
 
 You can do **A only**, **B only**, or **both** (recommended: B for intuition, then A for a tiny `.v` sketch).
 
-Prereq comfort: **learn_digital** concepts. Next: **learn_systemverilog** or simulator courses. Legacy: (archive; prefer **learn_verilog** / **learn_systemverilog**) (archive; prefer **learn_digital** / **learn_verilog**).
+Prereq comfort: **learn_digital** concepts. Next: **learn_systemverilog** or simulator courses. Offline reference: (archive; prefer **learn_verilog** / **learn_systemverilog**) (archive; prefer **learn_digital** / **learn_verilog**).
 
 ## Setup (Track A)
 

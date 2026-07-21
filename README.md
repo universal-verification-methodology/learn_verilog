@@ -126,4 +126,3 @@ All primary labs for this course are **shipped**: [module-diagram](https://unive
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — see [`LICENSE`](LICENSE).
 
-Path split from [`learn_digital (legacy archive ignored)`](https://github.com/universal-verification-methodology/learn_digital) and [`learn_verilog / learn_systemverilog (legacy archive ignored)`](https://github.com/universal-verification-methodology/learn_verilog). Platform tools and the parent monorepo may carry additional notices.
